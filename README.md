@@ -1,4 +1,7 @@
 # QuickNote
+<!-- GITHUB-GLOBAL LANGUAGE SWITCHER START -->
+> 🌐 [English](translations/en/README.md)
+<!-- GITHUB-GLOBAL LANGUAGE SWITCHER END -->
 
 > 一个极简的 macOS 菜单栏应用，用全局快捷键快速捕获终端命令、选中文字到每日 Markdown 笔记，不打断你的工作流。
 
