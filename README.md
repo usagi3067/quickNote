@@ -5,6 +5,9 @@
 ![macOS](https://img.shields.io/badge/macOS-14.0+-blue)
 ![Swift](https://img.shields.io/badge/Swift-5.9-orange)
 ![License](https://img.shields.io/badge/license-MIT-green)
+<!-- GITHUB-GLOBAL LANGUAGE SWITCHER START -->
+> 🌐 [English](translations/en/README.md)
+<!-- GITHUB-GLOBAL LANGUAGE SWITCHER END -->
 
 ---
 
